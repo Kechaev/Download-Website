@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session Booker: download</title>
+<meta name="description" content="Session Booker books your free casual sessions automatically at midnight. Download for Windows.">
+<style>
+  /* ---- Look: one accent colour, lots of white space ---- */
+  :root {
+    --accent: #4F46E5;
+    --accent-dark: #4338CA;
+    --accent-light: #EEF0FF;
+    --accent-text: #3730A3;
+    --text: #101828;
+    --muted: #475467;
+    --border: #E4E7EC;
+    --bg: #F6F7F9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: var(--accent-text); }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  header { background: #fff; border-bottom: 1px solid var(--border); }
+  header .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
+  header strong { font-size: 18px; }
+
+  .hero { text-align: center; padding: 72px 0 56px; }
+  .hero h1 { margin: 0 0 16px; font-size: clamp(30px, 6vw, 44px); line-height: 1.15; letter-spacing: -0.02em; }
+  .hero p { margin: 0 auto; max-width: 520px; font-size: 18px; color: var(--muted); }
+
+  .button {
+    display: inline-block; margin-top: 32px; padding: 16px 32px;
+    background: var(--accent); color: #fff; text-decoration: none;
+    font-size: 18px; font-weight: 600; border-radius: 12px;
+  }
+  .button:hover { background: var(--accent-dark); }
+  .button:focus-visible { outline: 3px solid var(--accent-text); outline-offset: 3px; }
+  .meta { margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+  section { padding: 8px 0 40px; }
+  h2 { font-size: 22px; margin: 0 0 16px; }
+  .card { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+  ol.steps li { position: relative; padding: 0 0 20px 48px; counter-increment: step; }
+  ol.steps li:last-child { padding-bottom: 0; }
+  ol.steps li::before {
+    content: counter(step); position: absolute; left: 0; top: 0;
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--accent-light); color: var(--accent-text);
+    font-weight: 700; text-align: center; line-height: 32px;
+  }
+  ol.steps strong { display: block; }
+  ol.steps span { color: var(--muted); }
+
+  .note { margin-top: 20px; padding: 14px 16px; border-radius: 12px; background: #FFFAEB; color: #93370D; font-size: 15px; }
+
+  ul.features { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+  ul.features li { padding-left: 28px; position: relative; }
+  ul.features li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+  footer { padding: 24px 0 56px; text-align: center; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <!-- the app icon, drawn inline so no image file is needed -->
+    <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+      <rect width="32" height="32" rx="8" fill="#4F46E5"/>
+      <rect x="6.4" y="8.3" width="19.2" height="17.9" rx="2.3" fill="#fff"/>
+      <rect x="10.5" y="5.4" width="2.4" height="5.2" rx="1" fill="#fff" stroke="#4F46E5" stroke-width=".5"/>
+      <rect x="19.2" y="5.4" width="2.4" height="5.2" rx="1" fill="#fff" stroke="#4F46E5" stroke-width=".5"/>
+      <path d="M10.9 17.9l3.8 3.8 6.8-7" fill="none" stroke="#4F46E5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <strong>Session Booker</strong>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <h1>Your sessions, booked at midnight.</h1>
+    <p>Session Booker logs in just before 00:00 and books your favourite free casual session the moment it opens, so you never have to stay up for it.</p>
+
+    <!-- The download button. The file SessionBookerSetup.exe must sit in the same folder as this page. -->
+    <a class="button" href="SessionBookerSetup.exe" download>Download for Windows</a>
+    <div class="meta">Version 1.0.0 &middot; Windows 10 or 11 &middot; Free</div>
+  </div>
+
+  <section>
+    <h2>How to install</h2>
+    <div class="card">
+      <ol class="steps">
+        <li><strong>Download and open the file</strong><span>Double-click <em>SessionBookerSetup.exe</em>.</span></li>
+        <li><strong>If Windows says "Windows protected your PC"</strong><span>Click <em>More info</em>, then <em>Run anyway</em>. This appears because the app is new and not signed with a paid certificate.</span></li>
+        <li><strong>Click Next, then Finish</strong><span>Keep the desktop shortcut ticked. The app opens when it is done. No administrator rights needed.</span></li>
+        <li><strong>Set up once</strong><span>Say whether this week is Week 1 or Week 2, sign in with your university email, then pick your favourite sessions.</span></li>
+      </ol>
+      <div class="note">Before midnight, turn the computer on, sign in to Windows and keep it plugged in. Session Booker keeps it awake and does the rest.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="card">
+      <ul class="features">
+        <li>A simple grid for every session from 07:00 to 22:00, with a separate list for Week 1 and Week 2 of your two-week cycle.</li>
+        <li>Books at 00:00 only sessions that are free, one per day, in the order you chose.</li>
+        <li>Link a friend and book two back-to-back sessions together without fighting over the same slot.</li>
+        <li>Keeps the PC awake while it works, then shuts it down automatically if you want.</li>
+        <li>Your password is stored in Windows Credential Manager. Your preferences and booked sessions stay on your own computer.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Session Booker is an independent tool and is not affiliated with the university or the booking system.
+    Use it only with your own account.
+  </div>
+</footer>
+
+</body>
+</html>
